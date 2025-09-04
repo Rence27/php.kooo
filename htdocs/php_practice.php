@@ -110,14 +110,142 @@
 
       //  var_dump(explode("u"));
 
-      echo "Hello World";
-      $x = "Hello";
-      $y = "Love";
+     //echo "Hello World";
+     // $x = "Hello";
+     // $y = "Love";
       
       
-      echo $x . " " . $y,"<br>";
-      echo "$x $y <br>" ;
-      echo "Juan \$Immortal\" Enrile";
+      //echo $x . " " . $y,"<br>";
+      //echo "$x $y <br>" ;
+      //echo "Juan \$Immortal\" Enrile";
+
+
+     // $a = (object) 'Jerry';
+     // $b = (object) 5;
+     // $c = (object) 4.5;
+     // $d = (object) true;
+     // $g = (object) null;
+     // $h = (object) fopen("php_practice.php", "r");
+
+     // unset($a);
+
+    // var_dump($a);
+    // echo "<br>";
+    // var_dump($b);
+    // echo "<br>";
+    // var_dump($c);
+    // echo "<br>";
+    // var_dump($d);
+    // echo "<br>";
+    // var_dump($g);
+    // echo "<br>";
+    // var_dump($h);
+    // echo "<br>";
+
+    // $x = pi();
+    // echo $x;
+
+
+    //echo abs(6);
+
+    // echo sqrt(2);
+
+    //echo round(5.4);
+
+    //echo rand(5 , 20);
+
+    //$_asd = 5;
+    //define("GREETING", "HELLO");
+    //echo GREETING;
+
+    //function test(){
+    // echo GREETING;
+
+    //}
+
+   // test();
+
+  // $x = 5;
+   
+   //$x = $x + 10;
+  // $x += 10:
+
+  // echo $x;
+
+    //  var_dump(5 == 5);
+    //  var_dump("5" === "5");
+    //  var_dump(5 <> 7);
+    //  var_dump(5 !== "5");
+
+    // echo 2 <=> 2;
+
+   // $x = 5;
+   // echo ++$x;
+
+
+   // $y = 5;
+   // echo $y++;
+   // echo $y;
+
+   // var_dump(true and true);
+   //var_dump(5==="5" && 5===5);
+
+// or 
+  // var_dump(true or true);
+
+   // xor
+
+  // var_dump(true xor false);
+
+   //! reverse
+
+  // var_dump(!false);
+
+// .
+  $x = "Hello";
+
+  //.= append
+
+  $x .= "Hello":
+  echo $x;
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       
 
 
@@ -130,7 +258,7 @@
 
         
 
-    ?>
+?>
 </body>
 </html>
 
